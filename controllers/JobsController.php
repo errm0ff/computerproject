@@ -1,32 +1,68 @@
 <?php
-class JobsController {
-    protected $pdo;
 
-    public function __construct() {
-        require_once __DIR__ . '/DBController.php';
-        $this->pdo = (new DBController())->getConnection();
+class JobsController
+{
+    /**
+     * Jobs list page.
+     */
+    public function index()
+    {
+        $this->render(
+            'jobs'
+        );
     }
 
-    // Show all jobs
-    public function index() {
-        $stmt = $this->pdo->prepare("
-            SELECT jp.*, 
-                   jl.l_name AS location_name, 
-                   jc.cat_name AS category_name
-            FROM jobs_posts jp
-            JOIN jobs_locations jl ON jp.j_location = jl.l_id
-            JOIN jobs_categories jc ON jp.j_category = jc.cat_id
-            WHERE jp.j_available = 1
-            ORDER BY jp.j_post_date DESC
-        ");
-        $stmt->execute();
-        $jobs = $stmt->fetchAll(PDO::FETCH_ASSOC);
 
-        $this->render('jobs', ['jobs' => $jobs]);
+    /**
+     * Individual job page.
+     *
+     * Example:
+     *
+     * /jobs/details/3
+     */
+    public function details($id)
+    {
+        $jobId =
+            filter_var(
+                $id,
+                FILTER_VALIDATE_INT
+            );
+
+
+        if (
+            $jobId === false
+            ||
+            $jobId <= 0
+        ) {
+
+            http_response_code(404);
+
+            echo 'Job not found.';
+
+            return;
+        }
+
+
+        $this->render(
+            'job',
+            [
+                'jobId' => $jobId
+            ]
+        );
     }
 
-    private function render($view, $data = []) {
+
+    private function render(
+        $view,
+        $data = []
+    ) {
+
         extract($data);
-        require __DIR__ . '/../views/' . $view . '.php';
+
+
+        require __DIR__
+            . '/../views/'
+            . $view
+            . '.php';
     }
 }

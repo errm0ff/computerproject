@@ -3,10 +3,59 @@
     <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
     <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
         <group>
-            <file>file:/C:/xampp/htdocs/computerproject/views/home.php</file>
+            <file>file:/C:/xampp/htdocs/computerproject/views/employer-applicants.php</file>
+            <file>file:/C:/xampp/htdocs/computerproject/controllers/DBController.php</file>
+            <file>file:/C:/xampp/htdocs/computerproject/api/Controllers/AuthApiController.php</file>
+            <file>file:/C:/xampp/htdocs/computerproject/assets/js/jobs.js</file>
             <file>file:/C:/xampp/htdocs/computerproject/.htaccess</file>
+            <file>file:/C:/xampp/htdocs/computerproject/assets/js/register.js</file>
+            <file>file:/C:/xampp/htdocs/computerproject/assets/css/about.css</file>
+            <file>file:/C:/xampp/htdocs/computerproject/api/Controllers/EmployerJobsApiController.php</file>
+            <file>file:/C:/xampp/htdocs/computerproject/assets/css/admin.css</file>
+            <file>file:/C:/xampp/htdocs/computerproject/assets/css/login.css</file>
+            <file>file:/C:/xampp/htdocs/computerproject/assets/css/register.css</file>
+            <file>file:/C:/xampp/htdocs/computerproject/controllers/RegisterController.php</file>
+            <file>file:/C:/xampp/htdocs/computerproject/api/Controllers/AdminApiController.php</file>
+            <file>file:/C:/xampp/htdocs/computerproject/assets/css/employer-create.css</file>
+            <file>file:/C:/xampp/htdocs/computerproject/controllers/ApplicationsController.php</file>
+            <file>file:/C:/xampp/htdocs/computerproject/assets/js/employer-edit.js</file>
+            <file>file:/C:/xampp/htdocs/computerproject/views/employer-create.php</file>
+            <file>file:/C:/xampp/htdocs/computerproject/assets/css/job.css</file>
+            <file>file:/C:/xampp/htdocs/computerproject/assets/css/applications.css</file>
+            <file>file:/C:/xampp/htdocs/computerproject/assets/js/employer-applicants.js</file>
+            <file>file:/C:/xampp/htdocs/computerproject/controllers/AuthController.php</file>
+            <file>file:/C:/xampp/htdocs/computerproject/controllers/JobsController.php</file>
+            <file>file:/C:/xampp/htdocs/computerproject/views/partials/footer.php</file>
+            <file>file:/C:/xampp/htdocs/computerproject/assets/css/employer.css</file>
+            <file>file:/C:/xampp/htdocs/computerproject/controllers/AdminController.php</file>
+            <file>file:/C:/xampp/htdocs/computerproject/controllers/PagesController.php</file>
+            <file>file:/C:/xampp/htdocs/computerproject/api/index.php</file>
+            <file>file:/C:/xampp/htdocs/computerproject/views/job.php</file>
+            <file>file:/C:/xampp/htdocs/computerproject/assets/css/jobs.css</file>
+            <file>file:/C:/xampp/htdocs/computerproject/api/Controllers/JobsApiController.php</file>
+            <file>file:/C:/xampp/htdocs/computerproject/api/Controllers/EmployerApplicationsApiController.php</file>
+            <file>file:/C:/xampp/htdocs/computerproject/views/contact.php</file>
+            <file>file:/C:/xampp/htdocs/computerproject/api/Controllers/ApiController.php</file>
+            <file>file:/C:/xampp/htdocs/computerproject/views/partials/header.php</file>
+            <file>file:/C:/xampp/htdocs/computerproject/views/applications.php</file>
+            <file>file:/C:/xampp/htdocs/computerproject/views/employer-edit.php</file>
+            <file>file:/C:/xampp/htdocs/computerproject/assets/js/applications.js</file>
+            <file>file:/C:/xampp/htdocs/computerproject/views/about.php</file>
+            <file>file:/C:/xampp/htdocs/computerproject/views/jobs.php</file>
+            <file>file:/C:/xampp/htdocs/computerproject/views/login.php</file>
+            <file>file:/C:/xampp/htdocs/computerproject/views/employer.php</file>
+            <file>file:/C:/xampp/htdocs/computerproject/views/register.php</file>
+            <file>file:/C:/xampp/htdocs/computerproject/api/Controllers/ApplicationsApiController.php</file>
+            <file>file:/C:/xampp/htdocs/computerproject/assets/js/admin.js</file>
+            <file>file:/C:/xampp/htdocs/computerproject/assets/css/contact.css</file>
+            <file>file:/C:/xampp/htdocs/computerproject/assets/js/login.js</file>
+            <file>file:/C:/xampp/htdocs/computerproject/views/admin.php</file>
+            <file>file:/C:/xampp/htdocs/computerproject/assets/js/job.js</file>
+            <file>file:/C:/xampp/htdocs/computerproject/assets/css/employer-applicants.css</file>
+            <file>file:/C:/xampp/htdocs/computerproject/assets/js/employer.js</file>
             <file>file:/C:/xampp/htdocs/computerproject/index.php</file>
-            <file>file:/C:/xampp/htdocs/computerproject/controllers/HomeController.php</file>
+            <file>file:/C:/xampp/htdocs/computerproject/controllers/EmployerController.php</file>
+            <file>file:/C:/xampp/htdocs/computerproject/assets/js/employer-create.js</file>
         </group>
     </open-files>
 </project-private>

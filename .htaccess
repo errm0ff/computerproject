@@ -1,7 +1,28 @@
-RewriteEngine On
-RewriteBase /computerproject/
+Options -MultiViews
 
-# Redirect all requests to index.php
-RewriteCond %{REQUEST_FILENAME} !-f
-RewriteCond %{REQUEST_FILENAME} !-d
-RewriteRule ^(.*)$ index.php?url=$1 [QSA,L]
+RewriteEngine On
+# Home → Jobs
+RewriteRule ^$ /computerproject/jobs [R=302,L]
+RewriteRule ^home/?$ /computerproject/jobs [R=302,L]
+
+#
+
+
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# ------------------------------------------------------------
+# API ROUTES
+# ------------------------------------------------------------
+
+RewriteRule ^api/?$ api/index.php [L,QSA]
+
+RewriteRule ^api/(.+)$ api/index.php?url=$1 [L,QSA]
+
+
+# ------------------------------------------------------------
+# NORMAL WEBSITE ROUTES
+# ------------------------------------------------------------
+
+RewriteRule ^(.+)$ index.php?url=$1 [L,QSA]
